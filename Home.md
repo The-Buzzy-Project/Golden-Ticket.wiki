@@ -1,0 +1,3 @@
+Welcome to the Golden-Ticket wiki!
+
+Stuff needs to go here...
